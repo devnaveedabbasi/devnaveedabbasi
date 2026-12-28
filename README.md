@@ -1,100 +1,65 @@
-<!-- ![banner](https://github.com/Naveed-Abbasi786/Naveed-Abbasi786/blob/main/banner5.jpg) -->
-
 <h1 align="center">Hi, I'm Naveed Abbasi 👋</h1>
-<h3 align="center">MERN Stack Developer | Building Scalable Web Applications</h3>
+<h3 align="center">Full Stack Developer | Web & React Native Mobile Apps</h3>
 
 ---
 
-###  About Me  
+### About Me
 
-I'm a passionate **MERN Stack Developer** from Pakistan, dedicated to crafting dynamic, efficient, and user-centric web applications.  
-I specialize in developing full-stack solutions using **MongoDB, Express.js, React.js, and Node.js**, with a strong focus on clean architecture and responsive design.  
-
-Currently expanding my expertise in *MernStack* to deliver production-ready applications that excel across all platforms.  
+I'm a **Full Stack Developer** from Pakistan with 2+ years of experience, building web and mobile apps.
+I work mainly with **Node.js, Next.js, React Native and TypeScript**, using **MongoDB** or **PostgreSQL with Prisma**.
 
 ---
 
-###  What I Do  
+### What I Do
 
--  Build scalable full-stack web applications using the **MERN Stack**  
--  Design and develop secure REST APIs with **Node.js & Express.js**  
--  Create clean, modern UIs using **React.js & Tailwind CSS**  
--  Integrate **Firebase** for authentication, hosting, and real-time databases  
--  Write maintainable, optimized, and reusable code for long-term projects  
-
----
-
-
-
-<!-- <p align="center"> 
-### 🧠 Tech Stack  
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/> 
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="50" height="50"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="50" height="50"/> 
-  </a> 
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="50" height="50"/> 
-  </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="50" height="50"/> 
-  </a> 
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="50" height="50"/> 
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="50" height="50"/> 
-  </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="50" height="50"/> 
-  </a> 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="50" height="50"/> 
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="50" height="50"/> 
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="50" height="50"/> 
-  </a>
-</p> -->
-
-
-
-
-<!-- <div align="center">
-### 📊 GitHub Analytics     
-  <img height="200" width="400" src="https://github-readme-stats.vercel.app/api?username=devnaveedabbasi&theme=dark&hide_border=false&include_all_commits=false&count_private=false"/>
-  <img height="270" width="435" src="https://nirzak-streak-stats.vercel.app/?user=devnaveedabbasi&theme=dark&hide_border=false" />
-<br/>
-</div>
----
-#### 🔥  Trophies
-<img src="https://github-profile-trophy.vercel.app/?username=devnaveedabbasi&theme=tokyonight&no-frame=true" />
--->
-
-
-
-
-
-
-
-
-</div>
+- Build full-stack web applications with **Next.js, React and Node.js**
+- Build mobile apps with **React Native**
+- Design secure REST APIs with **Node.js and Express.js**
+- Create clean, responsive UIs with **Tailwind CSS**
+- Integrate **Firebase**, payment gateways, **Socket.IO** and AI (OpenAI, Gemini)
+- Deploy with **Docker, AWS, Vercel** and CI/CD
 
 ---
 
-### 💬 Developer Quote  
+### Tech Stack
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" alt="React Native" title="React Native" width="45" height="45"/>
+  <img src="https://cdn.simpleicons.org/nextdotjs/888888" alt="Next.js" title="Next.js" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="45" height="45"/>
+  <img src="https://cdn.simpleicons.org/express/888888" alt="Express" title="Express" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="45" height="45"/>
+  <img src="https://cdn.simpleicons.org/prisma/888888" alt="Prisma" title="Prisma" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="45" height="45"/>
+  <img src="https://cdn.simpleicons.org/socketdotio/888888" alt="Socket.IO" title="Socket.IO" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="45" height="45"/>
+  <img src="https://cdn.simpleicons.org/vercel/888888" alt="Vercel" title="Vercel" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="45" height="45"/>
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=devnaveedabbasi&show_icons=true&theme=radical" alt="GitHub stats" height="170"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=devnaveedabbasi&layout=compact&theme=radical" alt="Top languages" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=devnaveedabbasi&theme=radical" alt="GitHub streak" height="170"/>
+</p>
+
+---
+
+### 💬 Developer Quote
 
 <div align="center">
 
@@ -104,7 +69,7 @@ Currently expanding my expertise in *MernStack* to deliver production-ready appl
 
 ---
 
-### 🤝 Connect With Me  
+### 🤝 Connect With Me
 
 <p align="center">
   <a href="mailto:naveedabbasi8651@gmail.com">
@@ -116,7 +81,7 @@ Currently expanding my expertise in *MernStack* to deliver production-ready appl
   <a href="https://github.com/devnaveedabbasi">
     <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://naveedabbasi.vercel.app/">
+  <a href="https://www.naveedabbasi.tech">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
