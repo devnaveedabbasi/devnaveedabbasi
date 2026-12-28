@@ -41,7 +41,6 @@ I work mainly with **Node.js, Next.js, React Native and TypeScript**, using **Mo
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="45" height="45"/>
   <img src="https://cdn.simpleicons.org/vercel/888888" alt="Vercel" title="Vercel" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="45" height="45"/>
 </p>
 
 ---
