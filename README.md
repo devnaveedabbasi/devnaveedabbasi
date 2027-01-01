@@ -27,7 +27,6 @@ I work mainly with **Node.js, Next.js, React Native and TypeScript**, using **Mo
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" alt="React Native" title="React Native" width="45" height="45"/>
   <img src="https://cdn.simpleicons.org/nextdotjs/888888" alt="Next.js" title="Next.js" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="45" height="45"/>
@@ -35,6 +34,7 @@ I work mainly with **Node.js, Next.js, React Native and TypeScript**, using **Mo
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="45" height="45"/>
   <img src="https://cdn.simpleicons.org/prisma/888888" alt="Prisma" title="Prisma" width="45" height="45"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" alt="React Native" title="React Native" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="45" height="45"/>
   <img src="https://cdn.simpleicons.org/socketdotio/888888" alt="Socket.IO" title="Socket.IO" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="45" height="45"/>
@@ -45,7 +45,7 @@ I work mainly with **Node.js, Next.js, React Native and TypeScript**, using **Mo
 
 ---
 
-### 📊 GitHub Stats
+<!-- ### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=devnaveedabbasi&show_icons=true&theme=radical" alt="GitHub stats" height="170"/>
@@ -54,7 +54,7 @@ I work mainly with **Node.js, Next.js, React Native and TypeScript**, using **Mo
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=devnaveedabbasi&theme=radical" alt="GitHub streak" height="170"/>
-</p>
+</p> -->
 
 ---
 
